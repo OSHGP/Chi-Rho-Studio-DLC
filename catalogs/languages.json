@@ -1,8 +1,8 @@
 {
   "format_version": 1,
   "catalog_name": "Chi Rho Studio Application Languages",
-  "generated_at": "2026-11-26T08:35:28-06:00",
-  "updated": "2026-11-26T08:35:28-06:00",
+  "generated_at": "2026-11-26T10:44:36-06:00",
+  "updated": "2026-11-26T10:44:36-06:00",
   "entries": [
     {
       "locale": "ru-RU",
@@ -16,9 +16,9 @@
       "translator": "",
       "completion": 100,
       "path": "../packages/languages/ru-RU.json",
-      "sha256": "b1824d27a97d7da75d7979bcf84c0e9d4612907f8ef1524d941b66e880effa54",
-      "file_size": 296451,
-      "updated": "2026-11-26T08:35:08-06:00",
+      "sha256": "89707fa1c0268dd4d2cbdd1a1f2330ced7bbe8a14d45184789be24f6fd27ba8a",
+      "file_size": 296445,
+      "updated": "2026-11-26T10:44:18-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
