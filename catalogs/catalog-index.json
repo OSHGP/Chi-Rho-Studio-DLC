@@ -1,17 +1,17 @@
 {
   "format_version": 1,
   "name": "Chi Rho Studio Catalog Subscription",
-  "updated": "2026-12-06T13:48:49-06:00",
+  "updated": "2026-12-09T21:39:05-06:00",
   "catalogs": [
     {
       "id": "languages",
       "name": "Application Languages",
       "type": "languages",
       "path": "languages.json",
-      "version": 15,
-      "updated": "2026-12-06T13:48:49-06:00",
+      "version": 16,
+      "updated": "2026-12-09T21:39:05-06:00",
       "file_size": 782,
-      "sha256": "84f6125d3fa591a8f47d78aec5a5ff89651bc6ed2f5967294706c2c82986dc68"
+      "sha256": "3ff49a9c170ecbb1c1bdf5e3608d252b5508c33db9fb24e73d04f74f39d72d83"
     },
     {
       "id": "bibles",
