@@ -13,9 +13,9 @@ Install in CRS: Settings > Content Libraries > Media > Import Media. Select the 
 
 | Package | Version | Download | SHA-256 Checksum |
 | --- | --- | --- | --- |
-| Announcements-en-US | 1.0.35 | [Download ZIP](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/media/announcements/Announcements-en-US-v1.zip) | 82a4a3f1c0095c5cc3f4b20c3bbda8ba05a5c439e7d74970b8bfa919d7d7f3d9 |
-| Prayer-List-en-US | 1.0.7 | [Download ZIP](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/media/prayer-list/Prayer-List-en-US-v1.zip) | 3edd52e02bf0eb371179871f1768afffef1f58900a5fb168f546c31e3e443193 |
-| Tithes-Offerings-en-US | 1.0.6 | [Download ZIP](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/media/tithes-offerings/Tithes-Offerings-en-US-v1.zip) | 3ac49436df129c524d977307904745253d445d5d9cab1cfb9ea384cfbc436dfd |
+| Announcements-en-US | 1.0.36 | [Download ZIP](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/media/announcements/Announcements-en-US-v1.zip) | 76d3eb562d7e125b3904b62f5dd6582a16fe6705a01b7b504c6d1f22dab72a7f |
+| Prayer-List-en-US | 1.0.9 | [Download ZIP](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/media/prayer-list/Prayer-List-en-US-v1.zip) | 0c804d9ad4cd73fb7d2f293e64a009cdc0b6e6d55704756a1d029d2fcb057437 |
+| Tithes-Offerings-en-US | 1.0.7 | [Download ZIP](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/media/tithes-offerings/Tithes-Offerings-en-US-v1.zip) | c73f5759b042593a58dfa75da0293063e7e8ac872911c870a219da1f34ed3d35 |
 
 Select a package link to download its ZIP directly. If GitHub shows the file
 page instead, choose **⋯ → Download** (or use GitHub's **Ctrl+Shift+S** shortcut
@@ -31,10 +31,14 @@ match the same bytes. These packages do not update automatically after import.
 
 ## Image collections
 
+Install in CRS: Settings > Content Libraries > Backgrounds & Cards > Install Packages. Image-collection ZIPs use Install Packages; individual image files use Add Images.
+
+
 | Package | Version | Download | SHA-256 Checksum |
 | --- | --- | --- | --- |
 | Demo Hill Collection | 1.0.1 | [Download ZIP](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/images/oshgp.images.2848e74c29f047d8/oshgp.images.2848e74c29f047d8-v1.zip) | 6ba368d8beb819bf460f727f7ddf86eb36fe51f7e0912cbeddad6b135e4ebe4b |
 | Demo Frame Collection | 1.0.1 | [Download ZIP](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/images/oshgp.images.9be4ba02332d4146/oshgp.images.9be4ba02332d4146-v1.zip) | 11b1228f32ae69b15e1d0a5e7438e21a2c0f05525c4dbd220e6e1f04a11288ee |
+| Background & Card | 1.0.0 | [Download ZIP](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/backgrounds_and_cards/packages/oshgp.images.7e43350e4e774228/oshgp.images.7e43350e4e774228-v1.zip) | 48c2f998a350045e404e72a143b6be811e4c975a693e384af5bb6bd5ce9e3a10 |
 
 ## Background packages
 
@@ -43,6 +47,6 @@ Install in CRS: Settings > Content Libraries > Backgrounds & Cards > Install Pac
 
 | Package | Version | Download | SHA-256 Checksum |
 | --- | --- | --- | --- |
-| Quiet Cloud Tunnel | 1.0.1 | [Download Background](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/backgrounds/oshgp.cloud_tunnel.canvas/oshgp.cloud_tunnel.canvas-v1.chirho-background) | 39007400c3da3c0dae4c050d35de4263fb394783b8b352dbf48a2fd58bf5e32f |
-| Gentle Rain | 0.2.1 | [Download Background](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/backgrounds_and_cards/packages/oshgp.gentle_rain_test/oshgp.gentle_rain_test-v0.chirho-background) | c61bcede7affc7bf726abd3b0ca4eca78c94c188e3d1747615ba2a759225fe77 |
-| Single Color | 1.0.0 | [Download Background](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/backgrounds_and_cards/packages/oshgp.single_color/oshgp.single_color-v1.chirho-background) | b103f1b260fc484b5c6adf1d5f42dd465b718f34c12ce94b098627738ee331cc |
+| Quiet Cloud Tunnel | 1.0.2 | [Download Background](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/backgrounds/oshgp.cloud_tunnel.canvas/oshgp.cloud_tunnel.canvas-v1.chirho-background) | a126722488013ae6e50d57b7d28d2aa657d16659adb5507d648d57740fcbe644 |
+| Gentle Rain | 0.2.2 | [Download Background](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/backgrounds_and_cards/packages/oshgp.gentle_rain_test/oshgp.gentle_rain_test-v0.chirho-background) | 92a4f5d8e2cf83833b649e2c22da1773fb38a76db59f8c0d9f99572f3951a6af |
+| Single Color | 1.0.1 | [Download Background](https://raw.githubusercontent.com/OSHGP/Chi-Rho-Studio-DLC/main/packages/backgrounds_and_cards/packages/oshgp.single_color/oshgp.single_color-v1.chirho-background) | f3bdebaddae6e546e25b5c64ef24bc7233995ed4b97dac3a7a6904dac29bbd6a |
