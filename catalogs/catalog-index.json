@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "name": "Chi Rho Studio Catalog Subscription",
-  "updated": "2026-12-12T13:43:47-06:00",
+  "updated": "2026-12-12T17:29:32-06:00",
   "catalogs": [
     {
       "id": "languages",
@@ -18,10 +18,10 @@
       "name": "Bible Translations",
       "type": "bibles",
       "path": "bible-catalog.json",
-      "version": 8,
-      "updated": "2026-12-12T13:43:47-06:00",
-      "file_size": 37872,
-      "sha256": "8f5b13ff95bde9530e048922c77dae4e5fd0c94a661aa96b2d9f1b7f90920e48"
+      "version": 9,
+      "updated": "2026-12-12T17:29:32-06:00",
+      "file_size": 44957,
+      "sha256": "8a3182443abfce6638d512c14104b1af55cba3c9a9c4decda0bfc32d69997924"
     },
     {
       "id": "hymns",
