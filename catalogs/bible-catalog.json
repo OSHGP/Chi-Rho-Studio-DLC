@@ -3,8 +3,8 @@
   "catalog_name": "Chi Rho Studio Reviewed Bible Catalog",
   "distribution_model": "direct_from_source",
   "source_index_url": "https://ebible.org/Scriptures/translations.csv",
-  "generated_at": "2026-12-12T23:28:55.871373+00:00",
-  "updated": "2026-12-12T23:28:55.871373+00:00",
+  "generated_at": "2026-12-12T23:54:33.143051+00:00",
+  "updated": "2026-12-12T23:54:33.143051+00:00",
   "entries": [
     {
       "id": "arb-vd",
@@ -729,7 +729,7 @@
     {
       "id": "fra_fob",
       "name": "La Sainte Bible",
-      "abbreviation": "FRA-FOB",
+      "abbreviation": "FRA-_FOB",
       "edition": "French Ostervald Bible",
       "language": "French",
       "language_code": "fra",
@@ -1143,7 +1143,7 @@
     {
       "id": "rusfb",
       "name": "Библия свободы",
-      "abbreviation": "RUSFB",
+      "abbreviation": "RUS-FB",
       "edition": "Russian Freedom Bible",
       "language": "Russian",
       "language_code": "rus",
