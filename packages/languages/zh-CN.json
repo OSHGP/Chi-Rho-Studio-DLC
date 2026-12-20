@@ -54,7 +54,8 @@
     "restart_console_failed": "无法自动重启 Chi Rho Studio，请手动重新打开应用。（{details}）",
     "restart_message": "Chi Rho Studio 将立即重启，让所有窗口和控件使用所选语言。",
     "restart_failed_title": "重启失败",
-    "restart_failed_message": "无法自动重启 Chi Rho Studio。请关闭并重新打开应用以完成语言切换。"
+    "restart_failed_message": "无法自动重启 Chi Rho Studio。请关闭并重新打开应用以完成语言切换。",
+    "instance_launch_failed": "Chi Rho Studio 无法完成此次启动请求。如果程序已打开，请使用“打开聚会方案”命令。\n\n{details}"
   },
   "workspace_startup": {
     "quick_setup_title": "Chi Rho Studio 快速设置",
@@ -1054,7 +1055,8 @@
       "missing_device": "不可用：{device}",
       "obs_audio_monitoring": "OBS 音频监听与演示音频",
       "obs_audio_monitoring_note": "演示和 OBS 浏览器源可能同时在同一台电脑上发声。为避免重声或回声，请关闭 OBS 对 Chi Rho 浏览器源的音频监听，或将 OBS 的音频监听设备设为音响操作员的耳机。",
-      "device_routing_note": "请在上方选择演示和放大媒体预览的音频输出。OBS 使用自己的音频设置。"
+      "device_routing_note": "请在上方选择演示和放大媒体预览的音频输出。OBS 使用自己的音频设置。",
+      "capture_unavailable": "由于音频接收组件未能启动，部分浏览器音频不可用。请重新启动 Chi Rho Studio 后重试。"
     },
     "browser_output": {
       "presentation_media_display": "使用演示卡片大小",

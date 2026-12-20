@@ -54,7 +54,8 @@
     "restart_console_failed": "Chi Rho Studio n’a pas pu redémarrer automatiquement. Rouvrez l’application manuellement. ({details})",
     "restart_message": "Chi Rho Studio va redémarrer pour appliquer la langue choisie à toutes les fenêtres et commandes.",
     "restart_failed_title": "Échec du redémarrage",
-    "restart_failed_message": "Chi Rho Studio n’a pas pu redémarrer automatiquement. Fermez puis rouvrez l’application pour terminer le changement de langue."
+    "restart_failed_message": "Chi Rho Studio n’a pas pu redémarrer automatiquement. Fermez puis rouvrez l’application pour terminer le changement de langue.",
+    "instance_launch_failed": "Chi Rho Studio n’a pas pu traiter cette demande de lancement. Si l’application est déjà ouverte, utilisez la commande « Ouvrir un plan de culte ».\n\n{details}"
   },
   "workspace_startup": {
     "quick_setup_title": "Configuration rapide de Chi Rho Studio",
@@ -1054,7 +1055,8 @@
       "missing_device": "Indisponible : {device}",
       "obs_audio_monitoring": "Écoute audio OBS et son de la présentation",
       "obs_audio_monitoring_note": "Le son de la présentation et celui de la source navigateur OBS peuvent être audibles sur le même ordinateur. Pour éviter les doublons ou l’écho, laissez l’écoute audio OBS désactivée pour la source Chi Rho ou dirigez le son du périphérique d’écoute OBS vers le casque de la régie.",
-      "device_routing_note": "Choisissez ci-dessus les sorties audio de la présentation et de l’aperçu agrandi. OBS gère sa propre sortie."
+      "device_routing_note": "Choisissez ci-dessus les sorties audio de la présentation et de l’aperçu agrandi. OBS gère sa propre sortie.",
+      "capture_unavailable": "Une partie du son du navigateur est indisponible, car le récepteur audio n’a pas pu démarrer. Redémarrez Chi Rho Studio pour réessayer."
     },
     "browser_output": {
       "presentation_media_display": "Reprend la taille de carte de présentation",

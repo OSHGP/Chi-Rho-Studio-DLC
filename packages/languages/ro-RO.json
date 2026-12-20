@@ -54,7 +54,8 @@
     "restart_console_failed": "Chi Rho Studio nu a putut reporni automat. Redeschide manual aplicația. ({details})",
     "restart_message": "Chi Rho Studio va reporni acum pentru ca toate ferestrele și comenzile să folosească limba aleasă.",
     "restart_failed_title": "Repornire nereușită",
-    "restart_failed_message": "Chi Rho Studio nu a putut reporni automat. Închide și redeschide aplicația pentru a finaliza schimbarea limbii."
+    "restart_failed_message": "Chi Rho Studio nu a putut reporni automat. Închide și redeschide aplicația pentru a finaliza schimbarea limbii.",
+    "instance_launch_failed": "Chi Rho Studio nu a putut finaliza această solicitare de lansare. Dacă aplicația este deja deschisă, folosiți comanda „Deschide planul slujbei”.\n\n{details}"
   },
   "workspace_startup": {
     "quick_setup_title": "Configurare rapidă Chi Rho Studio",
@@ -1054,7 +1055,8 @@
       "missing_device": "Indisponibil: {device}",
       "obs_audio_monitoring": "Monitorizare audio OBS și sunetul proiecției",
       "obs_audio_monitoring_note": "Sunetul proiecției și cel al sursei browser OBS se pot auzi simultan pe același calculator. Pentru a evita dublarea sau ecoul, lasă monitorizarea audio OBS oprită pentru sursa browser Chi Rho sau direcționează dispozitivul de monitorizare audio OBS către căștile responsabilului de sunet.",
-      "device_routing_note": "Selectează mai sus ieșirile audio pentru proiecție și pentru previzualizarea media mărită. OBS folosește propriul traseu audio."
+      "device_routing_note": "Selectează mai sus ieșirile audio pentru proiecție și pentru previzualizarea media mărită. OBS folosește propriul traseu audio.",
+      "capture_unavailable": "O parte din sunetul browserului nu este disponibilă deoarece receptorul audio nu a putut porni. Reporniți Chi Rho Studio pentru a încerca din nou."
     },
     "browser_output": {
       "presentation_media_display": "Folosește dimensiunea cardului de proiecție",

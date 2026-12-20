@@ -54,7 +54,8 @@
     "restart_console_failed": "Chi Rho Studio konnte nicht automatisch neu starten. Die App bitte von Hand erneut öffnen. ({details})",
     "restart_message": "Chi Rho Studio startet jetzt neu, damit alle Fenster und Bedienelemente die gewählte Sprache verwenden.",
     "restart_failed_title": "Neustart fehlgeschlagen",
-    "restart_failed_message": "Chi Rho Studio konnte nicht automatisch neu starten. Zum Abschluss des Sprachwechsels die App schließen und erneut öffnen."
+    "restart_failed_message": "Chi Rho Studio konnte nicht automatisch neu starten. Zum Abschluss des Sprachwechsels die App schließen und erneut öffnen.",
+    "instance_launch_failed": "Chi Rho Studio konnte diese Startanforderung nicht ausführen. Falls das Programm bereits geöffnet ist, verwenden Sie den Befehl „Gottesdienstplan öffnen“.\n\n{details}"
   },
   "workspace_startup": {
     "quick_setup_title": "Chi Rho Studio – Schnelleinrichtung",
@@ -1054,7 +1055,8 @@
       "missing_device": "Nicht verfügbar: {device}",
       "obs_audio_monitoring": "OBS-Audiomonitoring und Präsentationston",
       "obs_audio_monitoring_note": "Präsentation und OBS-Browserquelle können am selben Computer hörbar sein. Um doppelten Ton oder Echo zu vermeiden, das OBS-Audiomonitoring für die Chi-Rho-Browserquelle ausschalten oder das OBS-Audiomonitoringgerät auf den Kopfhörer am Tonplatz legen.",
-      "device_routing_note": "Oben die Audioausgaben für Präsentation und vergrößerte Medienvorschau wählen. OBS verwendet einen eigenen Audioweg."
+      "device_routing_note": "Oben die Audioausgaben für Präsentation und vergrößerte Medienvorschau wählen. OBS verwendet einen eigenen Audioweg.",
+      "capture_unavailable": "Ein Teil der Browser-Audioausgabe ist nicht verfügbar, da der zugehörige Audioempfänger nicht gestartet werden konnte. Starten Sie Chi Rho Studio erneut, um es noch einmal zu versuchen."
     },
     "browser_output": {
       "presentation_media_display": "Nutzt Kartengröße der Präsentation",

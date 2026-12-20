@@ -55,7 +55,8 @@
     "restart_console_failed": "לא ניתן היה להפעיל מחדש את Chi Rho Studio באופן אוטומטי. יש לפתוח את היישום מחדש ידנית. ({details})",
     "restart_message": "Chi Rho Studio יופעל מחדש כעת כדי שכל החלונות והפקדים ישתמשו בשפה שנבחרה.",
     "restart_failed_title": "ההפעלה מחדש נכשלה",
-    "restart_failed_message": "לא ניתן היה להפעיל מחדש את Chi Rho Studio באופן אוטומטי. כדי להשלים את שינוי השפה, יש לסגור את היישום ולפתוח אותו מחדש ידנית."
+    "restart_failed_message": "לא ניתן היה להפעיל מחדש את Chi Rho Studio באופן אוטומטי. כדי להשלים את שינוי השפה, יש לסגור את היישום ולפתוח אותו מחדש ידנית.",
+    "instance_launch_failed": "לא ניתן היה להשלים את בקשת ההפעלה של Chi Rho Studio. אם התוכנה כבר פתוחה, יש להשתמש בפקודה ״פתיחת תוכנית אספה״.\n\n{details}"
   },
   "workspace_startup": {
     "quick_setup_title": "הגדרה מהירה של Chi Rho Studio",
@@ -1055,7 +1056,8 @@
       "missing_device": "לא זמין: {device}",
       "obs_audio_monitoring": "האזנה לשמע ב־OBS ושמע בהצגה",
       "obs_audio_monitoring_note": "באותו מחשב אפשר לשמוע גם את שמע ההצגה וגם את מקור הדפדפן של OBS. כדי למנוע שמע כפול או הד, השאירו את ההאזנה למקור הדפדפן של Chi Rho כבויה ב־OBS, או הפנו את התקן ההאזנה של OBS לאוזניות של אחראי הסאונד.",
-      "device_routing_note": "בחרו למעלה את פלטי השמע של ההצגה ושל תצוגת המדיה המוגדלת. OBS מנתב את השמע בנפרד."
+      "device_routing_note": "בחרו למעלה את פלטי השמע של ההצגה ושל תצוגת המדיה המוגדלת. OBS מנתב את השמע בנפרד.",
+      "capture_unavailable": "חלק מהשמע של הדפדפן אינו זמין מפני שרכיב קליטת השמע לא הצליח לפעול. יש להפעיל מחדש את Chi Rho Studio כדי לנסות שוב."
     },
     "browser_output": {
       "presentation_media_display": "משתמש בגודל כרטיס ההצגה",

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
   "catalog_name": "Chi Rho Studio Application Languages",
-  "generated_at": "2026-12-18T11:32:35-06:00",
-  "updated": "2026-12-18T11:32:35-06:00",
+  "generated_at": "2026-12-19T19:43:40-06:00",
+  "updated": "2026-12-19T19:43:40-06:00",
   "entries": [
     {
       "locale": "de-DE",
@@ -14,11 +14,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/de-DE.json",
-      "sha256": "088c6874398fb9377aa2f5f9322038ed678d64f082622d1c3b22962e309955c7",
-      "file_size": 230579,
-      "updated": "2026-12-11T21:31:21-06:00",
+      "sha256": "cc00175aa110ff642619c7b4debd8be5854f47d00d63542f43dbff466add388b",
+      "file_size": 231008,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -33,11 +33,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/es-US.json",
-      "sha256": "f9af862320376a18cca7a489fa1efe1f3cb8acb741d9471399237f412178d57a",
-      "file_size": 228496,
-      "updated": "2026-12-11T21:31:37-06:00",
+      "sha256": "ba6ed226cd2d89079f58a0b4e5e1ee1d0724ef6bac2bc783c23116266807039b",
+      "file_size": 228855,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -52,11 +52,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/fr-FR.json",
-      "sha256": "7672290192c88b509e4fbbf07c77ac7ebd95f1ab97746a960d318b5a2a2e07d2",
-      "file_size": 234949,
-      "updated": "2026-12-11T21:31:37-06:00",
+      "sha256": "c20199d8f7ebafc21f455138e2195cd4e5705923daaec869760b0634ace9c918",
+      "file_size": 235324,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -71,11 +71,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/it-IT.json",
-      "sha256": "6a9366a2f41300d4931940dab67602429fe96b834908c74eea7c4cbbed2e9f6c",
-      "file_size": 225831,
-      "updated": "2026-12-13T19:13:34-06:00",
+      "sha256": "8db004e4deccb7fca57d13c282abdebf1e1888970ce5537d5cbb8d169051625c",
+      "file_size": 226197,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -90,11 +90,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/sw-KE.json",
-      "sha256": "7c06dbf498ab71d80764581b094abb611c3aef8ce45be38c2f07db9ea9e458b8",
-      "file_size": 227453,
-      "updated": "2026-12-13T19:13:34-06:00",
+      "sha256": "f936e27480c85c44d488d6041a2f4246d6ac34c431422196274df31cbb41d716",
+      "file_size": 227813,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -109,11 +109,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/pt-BR.json",
-      "sha256": "414b4ff9c86648c06efddf64317b6803f20da1e8c6ba0aeb5a89072ea2eb1cee",
-      "file_size": 227617,
-      "updated": "2026-12-11T21:31:37-06:00",
+      "sha256": "d1bfe0bb1473f8c90efd949dc82f353b577a9e7f6ded8efa88205db60a4ad8ad",
+      "file_size": 227995,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -128,11 +128,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/ro-RO.json",
-      "sha256": "f762bdb3353c4c5c697a163676d1cfa212e53e89c4fde00777623c523121e814",
-      "file_size": 231828,
-      "updated": "2026-12-13T19:13:34-06:00",
+      "sha256": "0c67012a4923dc0c66c3ac690b2a779a9a28d81dbcb02ccca022048ce6e30632",
+      "file_size": 232210,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -147,11 +147,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/vi-VN.json",
-      "sha256": "0375c6bf0a32613e76e3d4ac06c9eb1845008aa91fbdb5fd569979c876ada5ef",
-      "file_size": 244840,
-      "updated": "2026-12-13T19:13:34-06:00",
+      "sha256": "3d7a9a3800e92fc25177e4ef0c3756dc404e3c32cbc7d943ba758928e37bc9bf",
+      "file_size": 245249,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -166,11 +166,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/el-GR.json",
-      "sha256": "1d3c6d24f7f4f16a7d39a543ff758610d91876e883951fd86640c5ed76a96030",
-      "file_size": 334877,
-      "updated": "2026-12-11T21:31:37-06:00",
+      "sha256": "6a0260fa3b6b94bd99c755d8279fba27685a489ff7d4d2f691e7292bbd589f1e",
+      "file_size": 335528,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -187,9 +187,9 @@
       "translator": "",
       "completion": 100,
       "path": "../packages/languages/ru-RU.json",
-      "sha256": "51d8e2f4674ed2d03f0d7e61cb52b655da7660bd02a6cdf996f0eda0a9f9648c",
-      "file_size": 327593,
-      "updated": "2026-12-18T11:32:06-06:00",
+      "sha256": "dd66d6c97ce06bf57c5b791f3e957994b7ffe6c3aafc21042e44e2e4d0990282",
+      "file_size": 327857,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -204,11 +204,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/uk-UA.json",
-      "sha256": "5b3b5e2b5dfdcdfcdfa9c780e9f218b23fa54d24acecc45e41a7ba1c1959ba76",
-      "file_size": 316948,
-      "updated": "2026-12-13T19:13:34-06:00",
+      "sha256": "72e91779c73225212e5657cea19813bd0cb6493492b580e5625c7cbc54319798",
+      "file_size": 317497,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -223,11 +223,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "OSHGP",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/he-IL.json",
-      "sha256": "9b5af957acd0553e78ad09c3e8fdf375a08f71c89f3cc73840f561416a9b7f83",
-      "file_size": 265545,
-      "updated": "2026-12-12T13:29:21-06:00",
+      "sha256": "19f5a9dc7ba9557a906f1a12db6dfe285277a77e3f64d5001e3cd39f304cd31d",
+      "file_size": 266006,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -242,11 +242,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/ar-SA.json",
-      "sha256": "59b7827a3f115c7738552d5cbed91c3efb49b51c2cb865e637bed96c692e324d",
-      "file_size": 270024,
-      "updated": "2026-12-11T21:31:37-06:00",
+      "sha256": "81770a4d33f5a2645c5c7042481d2e0440ce228fa324dde05c24d0f9c97e137e",
+      "file_size": 270472,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -261,11 +261,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/th-TH.json",
-      "sha256": "45ec700485df472c981040108e1e465b2f5eaa13e035b10d5d3ea9175d7f59df",
-      "file_size": 369591,
-      "updated": "2026-12-13T19:13:34-06:00",
+      "sha256": "6f0c5dac01fe0c0364d056d261500e6bdb7be5ddf0fbb479231ad2307906bde2",
+      "file_size": 370310,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -280,11 +280,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/ja-JP.json",
-      "sha256": "64f93d496c22317043cea432394bee2e8fd873f1852e4305b6012883c86ca24c",
-      "file_size": 262120,
-      "updated": "2026-12-12T11:16:08-06:00",
+      "sha256": "36b20042d85e34cefebe7255748e2693899a09bd130013e7624d0d033fdfd95f",
+      "file_size": 262548,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -299,11 +299,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/zh-CN.json",
-      "sha256": "ed206eb4322d854555a86b36734307ca7dec98f1a1c43f54083021d69bff7aac",
-      "file_size": 201179,
-      "updated": "2026-12-11T21:31:38-06:00",
+      "sha256": "a5be3baf2da2b26bb9c157ca8a56b672ce6c4168506260e312138007c4fb6626",
+      "file_size": 201488,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -318,11 +318,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/zh-TW.json",
-      "sha256": "529384a6bf0b7e4124d2cb53acc4949c3f1ab00d5151c6ebcdeec05c39523e2a",
-      "file_size": 205064,
-      "updated": "2026-12-11T22:35:25-06:00",
+      "sha256": "9364bcc95240d0ecd8a5ee9f95f507d6707cffb9b1da54dd8b6df70f96747d50",
+      "file_size": 205382,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }
@@ -337,11 +337,11 @@
       "app_min_version": "0.15.1",
       "translation_format_version": 3,
       "translator": "",
-      "completion": 99,
+      "completion": 100,
       "path": "../packages/languages/ko-KR.json",
-      "sha256": "74af3573e1e05af531fea419b90e27a0a5dbf5624ac4a9125924540b9150bd82",
-      "file_size": 243135,
-      "updated": "2026-12-11T21:31:38-06:00",
+      "sha256": "3f3f515f068751a5e81748d18f0a2c52ec5d9cfcd4bd721f86d9940dbac785a4",
+      "file_size": 243548,
+      "updated": "2026-12-19T19:23:50-06:00",
       "native_review": {
         "status": "not_reviewed"
       }

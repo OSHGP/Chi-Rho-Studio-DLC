@@ -54,7 +54,8 @@
     "restart_console_failed": "Impossibile riavviare Chi Rho Studio automaticamente. Riapri l'app manualmente. ({details})",
     "restart_message": "Chi Rho Studio verrà riavviato per usare la lingua selezionata in tutte le finestre e in tutti i comandi.",
     "restart_failed_title": "Riavvio non riuscito",
-    "restart_failed_message": "Impossibile riavviare Chi Rho Studio automaticamente. Chiudi e riapri l'app per completare il cambio di lingua."
+    "restart_failed_message": "Impossibile riavviare Chi Rho Studio automaticamente. Chiudi e riapri l'app per completare il cambio di lingua.",
+    "instance_launch_failed": "Chi Rho Studio non ha potuto completare questa richiesta di avvio. Se il programma è già aperto, usa il comando «Apri piano del culto».\n\n{details}"
   },
   "workspace_startup": {
     "quick_setup_title": "Configurazione rapida di Chi Rho Studio",
@@ -1054,7 +1055,8 @@
       "missing_device": "Non disponibile: {device}",
       "obs_audio_monitoring": "Monitoraggio audio OBS e audio di proiezione",
       "obs_audio_monitoring_note": "L'audio di proiezione e quello della sorgente browser OBS possono sentirsi insieme sullo stesso computer. Per evitare raddoppi o eco, lascia spento il monitoraggio audio OBS per la sorgente browser Chi Rho oppure indirizza il dispositivo di monitoraggio audio OBS alle cuffie del tecnico.",
-      "device_routing_note": "Scegli sopra le uscite audio di Proiezione e dell'anteprima media ingrandita. OBS usa un percorso audio proprio."
+      "device_routing_note": "Scegli sopra le uscite audio di Proiezione e dell'anteprima media ingrandita. OBS usa un percorso audio proprio.",
+      "capture_unavailable": "Parte dell’audio del browser non è disponibile perché non è stato possibile avviare il ricevitore audio. Riavvia Chi Rho Studio per riprovare."
     },
     "browser_output": {
       "presentation_media_display": "Usa la dimensione della scheda di proiezione",

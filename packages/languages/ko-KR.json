@@ -54,7 +54,8 @@
     "restart_console_failed": "Chi Rho Studio를 자동으로 다시 시작하지 못했습니다. 앱을 직접 다시 열어 주세요. ({details})",
     "restart_message": "모든 창과 조작 요소에 선택한 언어를 적용하기 위해 지금 Chi Rho Studio를 다시 시작합니다.",
     "restart_failed_title": "다시 시작 실패",
-    "restart_failed_message": "Chi Rho Studio를 자동으로 다시 시작하지 못했습니다. 언어 변경을 완료하려면 앱을 닫았다가 직접 다시 여세요."
+    "restart_failed_message": "Chi Rho Studio를 자동으로 다시 시작하지 못했습니다. 언어 변경을 완료하려면 앱을 닫았다가 직접 다시 여세요.",
+    "instance_launch_failed": "Chi Rho Studio에서 이 실행 요청을 완료하지 못했습니다. 프로그램이 이미 열려 있다면 ‘예배 계획서 열기’ 명령을 사용하세요.\n\n{details}"
   },
   "workspace_startup": {
     "quick_setup_title": "Chi Rho Studio 빠른 설정",
@@ -1054,7 +1055,8 @@
       "missing_device": "사용할 수 없음: {device}",
       "obs_audio_monitoring": "OBS 오디오 모니터링 및 프레젠테이션 오디오",
       "obs_audio_monitoring_note": "한 컴퓨터에서 프레젠테이션과 OBS 브라우저 소스의 소리가 함께 들릴 수 있습니다. 소리가 겹치거나 울리지 않도록 Chi Rho 브라우저 소스의 OBS 오디오 모니터링을 끄거나 OBS 오디오 모니터링 장치를 음향 담당자의 헤드폰으로 지정하세요.",
-      "device_routing_note": "위에서 프레젠테이션과 확대 미디어 미리 보기의 오디오 출력을 선택하세요. OBS는 오디오 출력을 별도로 설정합니다."
+      "device_routing_note": "위에서 프레젠테이션과 확대 미디어 미리 보기의 오디오 출력을 선택하세요. OBS는 오디오 출력을 별도로 설정합니다.",
+      "capture_unavailable": "오디오 수신 기능을 시작하지 못해 일부 브라우저 오디오를 사용할 수 없습니다. Chi Rho Studio를 다시 시작하여 재시도하세요."
     },
     "browser_output": {
       "presentation_media_display": "프레젠테이션 카드 크기 사용",

@@ -54,7 +54,8 @@
     "restart_console_failed": "Chi Rho Studio không thể tự khởi động lại. Vui lòng mở lại ứng dụng. ({details})",
     "restart_message": "Chi Rho Studio sẽ khởi động lại để áp dụng ngôn ngữ đã chọn cho mọi cửa sổ và nút điều khiển.",
     "restart_failed_title": "Không thể khởi động lại",
-    "restart_failed_message": "Chi Rho Studio không thể tự khởi động lại. Hãy đóng rồi mở lại ứng dụng để hoàn tất việc đổi ngôn ngữ."
+    "restart_failed_message": "Chi Rho Studio không thể tự khởi động lại. Hãy đóng rồi mở lại ứng dụng để hoàn tất việc đổi ngôn ngữ.",
+    "instance_launch_failed": "Chi Rho Studio không thể hoàn tất yêu cầu khởi chạy này. Nếu ứng dụng đã mở, hãy dùng lệnh “Mở kế hoạch buổi lễ”.\n\n{details}"
   },
   "workspace_startup": {
     "quick_setup_title": "Thiết lập nhanh Chi Rho Studio",
@@ -1054,7 +1055,8 @@
       "missing_device": "Không có sẵn: {device}",
       "obs_audio_monitoring": "Kiểm âm OBS và âm thanh trình chiếu",
       "obs_audio_monitoring_note": "Âm thanh trình chiếu và âm từ nguồn trình duyệt OBS có thể cùng phát trên một máy. Để tránh âm thanh bị lặp hoặc vang, tắt kiểm âm nguồn trình duyệt Chi Rho trong OBS, hoặc chuyển Thiết bị kiểm âm của OBS sang tai nghe của kỹ thuật viên âm thanh.",
-      "device_routing_note": "Chọn đầu ra âm thanh cho Trình chiếu và bản xem trước phóng to ở trên. OBS dùng đường âm thanh riêng."
+      "device_routing_note": "Chọn đầu ra âm thanh cho Trình chiếu và bản xem trước phóng to ở trên. OBS dùng đường âm thanh riêng.",
+      "capture_unavailable": "Một phần âm thanh của trình duyệt không khả dụng do bộ thu âm thanh không thể khởi động. Hãy khởi động lại Chi Rho Studio để thử lại."
     },
     "browser_output": {
       "presentation_media_display": "Dùng cỡ thẻ trình chiếu",

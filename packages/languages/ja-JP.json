@@ -54,7 +54,8 @@
     "restart_console_failed": "Chi Rho Studio を自動で再起動できませんでした。手動で開き直してください。（{details}）",
     "restart_message": "Chi Rho Studio を再起動して、すべてのウィンドウと操作項目に選択した言語を適用します。",
     "restart_failed_title": "再起動できませんでした",
-    "restart_failed_message": "Chi Rho Studio を自動で再起動できませんでした。言語の切り替えを完了するには、アプリを閉じて開き直してください。"
+    "restart_failed_message": "Chi Rho Studio を自動で再起動できませんでした。言語の切り替えを完了するには、アプリを閉じて開き直してください。",
+    "instance_launch_failed": "Chi Rho Studio は起動要求を処理できませんでした。すでに起動している場合は、「礼拝プランを開く」を使用してください。\n\n{details}"
   },
   "workspace_startup": {
     "quick_setup_title": "Chi Rho Studio のクイックセットアップ",
@@ -1054,7 +1055,8 @@
       "missing_device": "使用不可：{device}",
       "obs_audio_monitoring": "OBS の音声モニタリングと会場表示の音声",
       "obs_audio_monitoring_note": "同じコンピューターで会場表示と OBS ブラウザーソースの両方の音が聞こえる場合があります。音の重複やエコーを防ぐには、Chi Rho ブラウザーソースの OBS 音声モニタリングをオフにするか、OBS の音声モニタリングデバイスを音響担当者のヘッドホンに設定してください。",
-      "device_routing_note": "上で会場表示とメディア拡大プレビューの音声出力先を選びます。OBS は独自の音声出力先を使います。"
+      "device_routing_note": "上で会場表示とメディア拡大プレビューの音声出力先を選びます。OBS は独自の音声出力先を使います。",
+      "capture_unavailable": "音声受信機能を起動できなかったため、一部のブラウザー音声を利用できません。Chi Rho Studio を再起動して、もう一度お試しください。"
     },
     "browser_output": {
       "presentation_media_display": "会場表示のカードサイズを使用",

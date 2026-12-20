@@ -54,7 +54,8 @@
     "restart_console_failed": "Chi Rho Studio imeshindwa kuwashwa upya kiotomatiki. Tafadhali ifungue mwenyewe. ({details})",
     "restart_message": "Chi Rho Studio itawashwa upya sasa ili madirisha na vidhibiti vyote vitumie lugha iliyochaguliwa.",
     "restart_failed_title": "Imeshindwa kuwashwa upya",
-    "restart_failed_message": "Chi Rho Studio imeshindwa kuwashwa upya kiotomatiki. Ifunge na uifungue mwenyewe ili kukamilisha kubadili lugha."
+    "restart_failed_message": "Chi Rho Studio imeshindwa kuwashwa upya kiotomatiki. Ifunge na uifungue mwenyewe ili kukamilisha kubadili lugha.",
+    "instance_launch_failed": "Chi Rho Studio imeshindwa kukamilisha ombi hili la uzinduzi. Ikiwa programu tayari imefunguliwa, tumia amri ya «Fungua Mpango wa Ibada».\n\n{details}"
   },
   "workspace_startup": {
     "quick_setup_title": "Usanidi wa haraka wa Chi Rho Studio",
@@ -1054,7 +1055,8 @@
       "missing_device": "Haipatikani: {device}",
       "obs_audio_monitoring": "Ufuatiliaji wa Sauti wa OBS na Sauti ya Onyesho",
       "obs_audio_monitoring_note": "Sauti ya Onyesho na ya chanzo cha kivinjari cha OBS zinaweza kusikika kwenye kompyuta moja. Kuzuia sauti kujirudia au kutoa mwangwi, zima ufuatiliaji wa sauti wa OBS kwa chanzo cha kivinjari cha Chi Rho, au elekeza Kifaa cha Ufuatiliaji wa Sauti cha OBS kwenye vipokea sauti vya fundi wa sauti.",
-      "device_routing_note": "Chagua towe la sauti la Onyesho na Onyesho Kubwa la Awali la Midia hapo juu. OBS ina mpangilio wake wa kuelekeza sauti."
+      "device_routing_note": "Chagua towe la sauti la Onyesho na Onyesho Kubwa la Awali la Midia hapo juu. OBS ina mpangilio wake wa kuelekeza sauti.",
+      "capture_unavailable": "Baadhi ya sauti za kivinjari hazipatikani kwa sababu kipokezi chake cha sauti hakikuweza kuanza. Anzisha upya Chi Rho Studio ili ujaribu tena."
     },
     "browser_output": {
       "presentation_media_display": "Hutumia ukubwa wa Kadi ya Onyesho",

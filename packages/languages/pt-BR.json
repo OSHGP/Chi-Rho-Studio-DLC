@@ -54,7 +54,8 @@
     "restart_console_failed": "Não foi possível reiniciar o Chi Rho Studio automaticamente. Abra o aplicativo novamente. ({details})",
     "restart_message": "O Chi Rho Studio será reiniciado agora para aplicar o idioma selecionado a todas as janelas e controles.",
     "restart_failed_title": "Falha ao reiniciar",
-    "restart_failed_message": "Não foi possível reiniciar o Chi Rho Studio automaticamente. Feche e abra o aplicativo para concluir a troca de idioma."
+    "restart_failed_message": "Não foi possível reiniciar o Chi Rho Studio automaticamente. Feche e abra o aplicativo para concluir a troca de idioma.",
+    "instance_launch_failed": "O Chi Rho Studio não conseguiu concluir esta solicitação de abertura. Se o programa já estiver aberto, use o comando “Abrir plano de culto”.\n\n{details}"
   },
   "workspace_startup": {
     "quick_setup_title": "Configuração rápida do Chi Rho Studio",
@@ -1054,7 +1055,8 @@
       "missing_device": "Indisponível: {device}",
       "obs_audio_monitoring": "Monitoramento de áudio no OBS e áudio da apresentação",
       "obs_audio_monitoring_note": "O som da apresentação e o da fonte de navegador do OBS podem sair pelo mesmo computador. Para evitar duplicação ou eco, deixe o monitoramento de áudio do OBS desligado para a fonte de navegador do Chi Rho ou direcione o dispositivo de monitoramento de áudio do OBS para os fones do técnico de som.",
-      "device_routing_note": "Selecione acima as saídas de áudio da apresentação e da prévia ampliada de mídia. O OBS usa sua própria saída."
+      "device_routing_note": "Selecione acima as saídas de áudio da apresentação e da prévia ampliada de mídia. O OBS usa sua própria saída.",
+      "capture_unavailable": "Parte do áudio do navegador está indisponível porque o receptor de áudio não pôde ser iniciado. Reinicie o Chi Rho Studio para tentar novamente."
     },
     "browser_output": {
       "presentation_media_display": "Usa o tamanho do cartão da apresentação",

@@ -54,7 +54,8 @@
     "restart_console_failed": "تعذّر تشغيل Chi Rho Studio تلقائيًا من جديد. افتح التطبيق يدويًا. ({details})",
     "restart_message": "سيُعاد تشغيل Chi Rho Studio الآن لتطبيق اللغة المحددة على جميع النوافذ وعناصر التحكم.",
     "restart_failed_title": "فشل إعادة التشغيل",
-    "restart_failed_message": "تعذّر تشغيل Chi Rho Studio تلقائيًا من جديد. أغلق التطبيق وافتحه لإتمام تغيير اللغة."
+    "restart_failed_message": "تعذّر تشغيل Chi Rho Studio تلقائيًا من جديد. أغلق التطبيق وافتحه لإتمام تغيير اللغة.",
+    "instance_launch_failed": "تعذّر على Chi Rho Studio إكمال طلب التشغيل هذا. إذا كان البرنامج مفتوحًا بالفعل، فاستخدم الأمر «فتح خطة خدمة».\n\n{details}"
   },
   "workspace_startup": {
     "quick_setup_title": "الإعداد السريع لـ Chi Rho Studio",
@@ -1054,7 +1055,8 @@
       "missing_device": "غير متاح: {device}",
       "obs_audio_monitoring": "مراقبة الصوت في OBS وصوت العرض",
       "obs_audio_monitoring_note": "قد يُسمع صوت العرض ومصدر المتصفح في OBS على الحاسوب نفسه. لتجنب تكرار الصوت أو صداه، اترك مراقبة الصوت في OBS معطّلة لمصدر متصفح Chi Rho، أو وجّه جهاز مراقبة الصوت في OBS إلى سماعات فني الصوت.",
-      "device_routing_note": "اختر مخارج صوت العرض ومعاينة الوسائط المكبّرة أعلاه. يستخدم OBS مخرج صوته الخاص."
+      "device_routing_note": "اختر مخارج صوت العرض ومعاينة الوسائط المكبّرة أعلاه. يستخدم OBS مخرج صوته الخاص.",
+      "capture_unavailable": "بعض صوت المتصفح غير متاح بسبب تعذّر تشغيل مكوّن استقبال الصوت. أعد تشغيل Chi Rho Studio للمحاولة مرة أخرى."
     },
     "browser_output": {
       "presentation_media_display": "يستخدم حجم بطاقة العرض",
